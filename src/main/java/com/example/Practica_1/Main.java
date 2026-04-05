@@ -18,7 +18,7 @@ public class Main{
     }
 
 
-    @GetMapping("/En_cinco_años")
+    @GetMapping("/Five_Years")
     public String getFiveYears(){
         return "Me llamo Sebastian Alvaro Anze Colque y en 5 años ya estare titulado de la carrera de Ingeniería de Sistemas, ya con bastante experiencia para crear proyectos que me ayuden a tener trabajos mejores y especializarme en algun area de Sistemas al mismo tiempo";
     }
@@ -102,16 +102,13 @@ public class Main{
         return resultado;
     }
 
-    // Lista para guardar películas por POST
     private List<Peliculas> listaPost = new ArrayList<>();
 
-    // GET - Ver películas agregadas por POST
     @GetMapping("/peliculas/post")
     public List<Peliculas> getPeliculasPost() {
         return listaPost;
     }
 
-    // POST - Agregar nueva película
     @PostMapping("/peliculas")
     public Peliculas postPelicula(@RequestBody Peliculas pelicula) {
         listaPost.add(pelicula);
